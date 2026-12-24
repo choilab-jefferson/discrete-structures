@@ -18,6 +18,7 @@ A hands-on, notebook-based open course covering Python basics, propositional and
 | [4. Induction, Recursion & Regex](Chapter04_Induction_Recursion_Regex.ipynb) | Identities, strong induction, Tower of Hanoi, Python re |
 | [5. Relations & Directed Graphs](Chapter05_Relations_and_Directed_Graphs.ipynb) | Relation properties, Warshall closure, NetworkX plots |
 | [6. Finite State Machines](Chapter06_Finite_State_Machines.ipynb) | 4-state parity DFA, custom runner, ending-in-01 DFA |
+| [7. Combinatorics & Probability](Chapter07_Combinatorics_and_Probability.ipynb) | Permutations/combinations, Inclusion–Exclusion, Birthday Paradox |
 
 ## Running the notebooks
 
@@ -31,6 +32,7 @@ A hands-on, notebook-based open course covering Python basics, propositional and
 | 4. Induction, Recursion & Regex | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter04_Induction_Recursion_Regex.ipynb) |
 | 5. Relations & Directed Graphs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter05_Relations_and_Directed_Graphs.ipynb) |
 | 6. Finite State Machines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter06_Finite_State_Machines.ipynb) |
+| 7. Combinatorics & Probability | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter07_Combinatorics_and_Probability.ipynb) |
 
 Local execution is also supported:
 
