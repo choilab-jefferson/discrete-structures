@@ -4,8 +4,7 @@
 
 Logic, proofs, sets, number theory, induction, recursion, regex, relations, FSMs, and combinatorics.
 
-> **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
-> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/discrete-structures/#lecture-notes](https://qradiomics.com/courses/discrete-structures/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 281 (Spring 2020, Spring 2021)*
 
