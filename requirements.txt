@@ -1,0 +1,7 @@
+numpy>=1.24
+matplotlib>=3.7
+networkx>=3.0
+sympy>=1.12
+nbformat>=5.9
+# Optional:
+# transitions>=0.9
