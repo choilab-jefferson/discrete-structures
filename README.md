@@ -10,7 +10,7 @@ Logic, proofs, sets, number theory, induction, recursion, regex, relations, FSMs
 > - *Historical curriculum reference: VSU CSCI 281 (Spring 2020, Spring 2021)*
 
 
-### Module 1 — Foundations
+### Module 1: Foundations
 
 | Chapter | What you learn |
 |---|---|
@@ -18,20 +18,20 @@ Logic, proofs, sets, number theory, induction, recursion, regex, relations, FSMs
 | [Logic & Proofs](Chapter02_Logic_and_Proofs.ipynb) | Truth tables, De Morgan, inference rules, quantifiers, `sympy` |
 | [Set Theory](Chapter03_Set_Theory.ipynb) | Union, intersection, difference, complement, power set |
 
-### Module 2 — Number Theory & Counting
+### Module 2: Number Theory & Counting
 
 | Chapter | What you learn |
 |---|---|
 | [Number Theory & Modular Arithmetic](Chapter04_Number_Theory.ipynb) | Euclidean GCD, Bézout, Sieve of Eratosthenes, tiny RSA |
 | [Combinatorics & Probability](Chapter09_Combinatorics_and_Probability.ipynb) | Permutations, combinations, Inclusion–Exclusion, Birthday Paradox |
 
-### Module 3 — Induction & Recursion
+### Module 3: Induction & Recursion
 
 | Chapter | What you learn |
 |---|---|
 | [Induction & Recursion](Chapter05_Induction_and_Recursion.ipynb) | Weak/strong induction, Hanoi, binary tree structural induction |
 
-### Module 4 — Formal Languages, Relations & Automata
+### Module 4: Formal Languages, Relations & Automata
 
 | Chapter | What you learn |
 |---|---|
