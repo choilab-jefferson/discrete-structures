@@ -2,23 +2,42 @@
 
 ## Discrete Structures with Python
 
-A hands-on, notebook-based open course covering Python basics, propositional and predicate logic, proofs, set theory, number theory, induction, recursion, regular expressions, relations, directed graphs, and finite state machines.
+Logic, proofs, sets, number theory, induction, recursion, regex, relations, FSMs, and combinatorics.
 
 > **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
-> - Code: **MIT License**
-> - Narrative & diagrams: **CC BY 4.0**
-> - Course page: [https://qradiomics.com/courses/discrete-structures/](https://qradiomics.com/courses/discrete-structures/)
+> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> - Web Lecture Notes: [https://qradiomics.com/courses/discrete-structures/#lecture-notes](https://qradiomics.com/courses/discrete-structures/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 281 (Spring 2020, Spring 2021)*
+
+
+### Module 1 — Foundations
 
 | Chapter | What you learn |
 |---|---|
-| [1. Python Basics](Chapter01_Python_Basics.ipynb) | Types, arithmetic, comprehensions, dicts, even Fibonacci |
-| [2. Logic and Proofs](Chapter02_Logic_and_Proofs.ipynb) | Truth tables, De Morgan, inference rules, quantifiers, sympy |
-| [3. Sets and Number Theory](Chapter03_Sets_and_Number_Theory.ipynb) | Power sets, Euclidean GCD, Bézout, Sieve, tiny RSA demo |
-| [4. Induction, Recursion & Regex](Chapter04_Induction_Recursion_Regex.ipynb) | Identities, strong induction, Tower of Hanoi, Python re |
-| [5. Relations & Directed Graphs](Chapter05_Relations_and_Directed_Graphs.ipynb) | Relation properties, Warshall closure, NetworkX plots |
-| [6. Finite State Machines](Chapter06_Finite_State_Machines.ipynb) | 4-state parity DFA, custom runner, ending-in-01 DFA |
-| [7. Combinatorics & Probability](Chapter07_Combinatorics_and_Probability.ipynb) | Permutations/combinations, Inclusion–Exclusion, Birthday Paradox |
+| [Python Basics](Chapter01_Python_Basics.ipynb) | Types, comprehensions, dicts, even Fibonacci |
+| [Logic & Proofs](Chapter02_Logic_and_Proofs.ipynb) | Truth tables, De Morgan, inference rules, quantifiers, `sympy` |
+| [Set Theory](Chapter03_Set_Theory.ipynb) | Union, intersection, difference, complement, power set |
+
+### Module 2 — Number Theory & Counting
+
+| Chapter | What you learn |
+|---|---|
+| [Number Theory & Modular Arithmetic](Chapter04_Number_Theory.ipynb) | Euclidean GCD, Bézout, Sieve of Eratosthenes, tiny RSA |
+| [Combinatorics & Probability](Chapter09_Combinatorics_and_Probability.ipynb) | Permutations, combinations, Inclusion–Exclusion, Birthday Paradox |
+
+### Module 3 — Induction & Recursion
+
+| Chapter | What you learn |
+|---|---|
+| [Induction & Recursion](Chapter05_Induction_and_Recursion.ipynb) | Weak/strong induction, Hanoi, binary tree structural induction |
+
+### Module 4 — Formal Languages, Relations & Automata
+
+| Chapter | What you learn |
+|---|---|
+| [Regular Expressions](Chapter06_Regular_Expressions.ipynb) | Character classes, digits/words, quantifiers with `re` |
+| [Relations & Directed Graphs](Chapter07_Relations_and_Directed_Graphs.ipynb) | Reflexive/symmetric/transitive checks, Warshall closure |
+| [Finite State Machines (DFA)](Chapter08_Finite_State_Machines.ipynb) | Formal 5-tuple, 4-state parity DFA, custom runner |
 
 ## Running the notebooks
 
@@ -26,15 +45,17 @@ A hands-on, notebook-based open course covering Python basics, propositional and
 
 | Chapter | |
 |---|---|
-| 1. Python Basics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter01_Python_Basics.ipynb) |
-| 2. Logic and Proofs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter02_Logic_and_Proofs.ipynb) |
-| 3. Sets and Number Theory | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter03_Sets_and_Number_Theory.ipynb) |
-| 4. Induction, Recursion & Regex | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter04_Induction_Recursion_Regex.ipynb) |
-| 5. Relations & Directed Graphs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter05_Relations_and_Directed_Graphs.ipynb) |
-| 6. Finite State Machines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter06_Finite_State_Machines.ipynb) |
-| 7. Combinatorics & Probability | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter07_Combinatorics_and_Probability.ipynb) |
+| Module 1: Python Basics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter01_Python_Basics.ipynb) |
+| Module 1: Logic & Proofs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter02_Logic_and_Proofs.ipynb) |
+| Module 1: Set Theory | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter03_Set_Theory.ipynb) |
+| Module 2: Number Theory & Modular Arithmetic | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter04_Number_Theory.ipynb) |
+| Module 2: Combinatorics & Probability | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter09_Combinatorics_and_Probability.ipynb) |
+| Module 3: Induction & Recursion | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter05_Induction_and_Recursion.ipynb) |
+| Module 4: Regular Expressions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter06_Regular_Expressions.ipynb) |
+| Module 4: Relations & Directed Graphs | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter07_Relations_and_Directed_Graphs.ipynb) |
+| Module 4: Finite State Machines (DFA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/discrete-structures/blob/main/Chapter08_Finite_State_Machines.ipynb) |
 
-Local execution is also supported:
+Local execution:
 
 ```bash
 git clone https://github.com/choilab-jefferson/discrete-structures.git
