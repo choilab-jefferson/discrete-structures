@@ -6,7 +6,6 @@ Logic, proofs, sets, number theory, induction, recursion, regex, relations, FSMs
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/discrete-structures/#lecture-notes](https://qradiomics.com/courses/discrete-structures/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 281 (Spring 2020, Spring 2021)*
 
 
 ### Module 1: Foundations
